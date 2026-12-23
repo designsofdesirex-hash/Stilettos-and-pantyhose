@@ -1,0 +1,16 @@
+{
+  "name": "stilettos-and-pantyhose",
+  "version": "1.0.0",
+  "description": "Stilettos and pantyhose",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "stilettos-and-pantyhose"
+  ],
+  "author": "Stilettos and pantyhose",
+  "license": "UNLICENSED",
+  "private": true
+}
